@@ -1,0 +1,3 @@
+# 노트북은 텍스트로 취급해 diff가 보이도록 함
+*.ipynb text
+*.ipynb linguist-language=Jupyter-Notebook
